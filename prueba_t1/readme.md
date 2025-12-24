@@ -282,3 +282,31 @@ Para pruebas internas en entornos locales, se pueden utilizar PANs ficticios que
 
 4111 1111 1111 1111
 4539 5787 6362 1486
+
+# Historial de cobros JSON
+
+[
+    {
+        "id": "694b52a595b73230d5ea08b2",
+        "cliente_id": "694b51fb95b73230d5ea08af",
+        "tarjeta_id": "694b529795b73230d5ea08b1",
+        "monto": 555.0,
+        "fecha_intento": "2025-12-24T02:40:37.252000",
+        "status": "approved",
+        "codigo_motivo": "1",
+        "reembolsado": true,
+        "fecha_reembolso": "2025-12-24T02:42:04.855000"
+    },
+    {
+        "id": "694b542495b73230d5ea08b3",
+        "cliente_id": "694b51fb95b73230d5ea08af",
+        "tarjeta_id": "694b529795b73230d5ea08b1",
+        "monto": 700.0,
+        "fecha_intento": "2025-12-24T02:47:00.311000",
+        "status": "approved",
+        "codigo_motivo": "1",
+        "reembolsado": false,
+        "fecha_reembolso": null
+    }
+]
+
